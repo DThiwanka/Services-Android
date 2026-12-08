@@ -13,5 +13,10 @@
 .externalNativeBuild
 .cxx
 local.properties
-config.bat
 node_modules
+
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
